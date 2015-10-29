@@ -1,3 +1,8 @@
+<!---
+*** WARNING *** WARNING *** WARNING *** WARNING *** WARNING *** WARNING ***
+This page is linked from within the Asqatasun app (in asqatasun.conf). Do not rename nor delete please :)
+-->
+
 Since version 2.0, Asqatasun works on the "generated HTML" : it refers to the HTML after JavaScript changes the DOM. It is the current DOM tree instead of the original source code. In other words, it corresponds to what the user can see in his browser.
 
 This evolution may impact the results as follows :
