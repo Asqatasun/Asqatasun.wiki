@@ -3,8 +3,9 @@
 |  Name |  License | Referentials supported |  Functionnalities |  Language |  Inserted here |
 | --- | --- | --- | --- | --- | --- |
 | [a11y](https://github.com/addyosmani/a11y) | Apache 2 | WCAG 2 (part of) | Page audit | en | dec 2014 |
-| [a11y.css](https://github.com/ffoodd/a11y.css) | [CC BY 3.0 FR](http://creativecommons.org/licenses/by/3.0/fr/) | AccessiWeb 2.2 (part of) | Pré-audit en temps réel sur les pages générée via une feuille de style CSS | en | janv 2015 |
+| [a11y.css](https://github.com/ffoodd/a11y.css) | [CC BY 3.0 FR](http://creativecommons.org/licenses/by/3.0/fr/) | AccessiWeb 2.2 (part of) | Pré-audit en temps réel sur les pages générée via une feuille de style CSS | en | janv 2015 | MPL v2 | WCAG | | EN | feb 2016 |
 | [aChecker](http://sourceforge.net/projects/achecker/) | GPL v2 | WCAG 2, section 508, Stanca, BITV | *   Page audit | en | 2011 |
+| [aXe](https://github.com/dequelabs/axe-core) |
 | [HERA](http://www.sidar.org/hera/) | GPL | WCAG 1 | *   Page audit | en, es, gl, de, it, pt, sr | june 2013 |
 | [kcatoes](http://opensource.keyconsulting.fr/kcatoes/) | GPL v3 | RGAA | *   Page audit *   Export | fr | june 2013 |
 | [Pa11y](http://pa11y.org/) | GPL v3 | WCAG 2, section 508 | *   Page audit | en | novembre 2013 |
