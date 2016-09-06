@@ -12,6 +12,7 @@
 | [QailJS](http://quailjs.org/) | GPL v2 | ? | *   Page audit | en | novembre 2013 |
 | [Tanaguru](http://www.tanaguru.org/) v3 | AGPL v3 | AccessiWeb 2.2 RGAA 2.2.1 | Audit of: *   File *   Page *   Site (crawler embedded) *   User Scenarios *   full JS web application Accessibility highlights *   deals with DHTML, DOM, AJAX *   manages CSS *   automates colors contrast *   automates language changes detection Other functionnalities: *   Export *   ability to implement any new  accessibility referential (generic rule mechanism) *   fully translatable (i18n+l10n) | fr, en | october 2013 |
 | [The A11y Machine](https://github.com/liip/TheA11yMachine) | BSD 3 Clauses | WCAG2, section 508 | Page + site audit | en | Jan 2016 |
+| [AccessLint-CI](https://github.com/accesslint/accesslint-ci) | MIT | ? | ? | en | Sept 2016 |
 
 ## Proprietary software for web accessibility
 
