@@ -1,6 +1,9 @@
 <!---
 *** WARNING *** WARNING *** WARNING *** WARNING *** WARNING *** WARNING ***
 This page is linked from within the Asqatasun app (in asqatasun.conf). Do not rename nor delete please :)
+
+/!\ 2016-09-23 information moved to repos: documentation/en/20_User_doc/userdoc-20-generated-HTML.md
+/!\ but keep this page for Asqatasun releases older than 4.0.3 (included)
 -->
 
 Since version 2.0, Asqatasun works on the "generated HTML" : it refers to the HTML after JavaScript changes the DOM. It is the current DOM tree instead of the original source code. In other words, it corresponds to what the user can see in his browser.
