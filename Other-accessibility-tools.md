@@ -19,6 +19,7 @@
 |  Name |  License | Referentials supported |  Language |  Inserted here |
 | --- | --- | --- | --- | --- | --- |
 | [AccessLint](http://accesslint.com/) | Proprietary | unknown | en | april 2014 |
+| [ASlint](https://www.aslint.org/) | Proprietary | unknown | en | October 2016 |
 | [AMP](https://www.ssbbartgroup.com/amp/index.php) | Proprietary | WCAG 2, section 508 | en | june 2013 |
 | [Compliance Sheriff](http://www.hisoftware.com/solutions/hisoftware-compliance-sheriff.aspx) | Proprietary | WCAG 2, section 508 | en | june 2013 |
 | [Compliance Detector](http://www.compliancedetector.com) | Proprietary | WCAG 2, section 508 | en | june 2013 |
